@@ -1,0 +1,1 @@
+import pyside6.QtQml  # type: ignore
